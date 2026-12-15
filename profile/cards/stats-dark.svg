@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="310" viewBox="0 0 630 310" role="img">
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url('data:font/woff2;base64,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') format('woff2');
+}
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    .stat-blk {
+      animation: dropBlock 12s ease-in-out infinite;
+    }
+    .stat-num {
+      animation: fadeNum 12s ease-in-out infinite;
+    }
+    @keyframes dropBlock {
+      0%, 66% { opacity: 1; transform: translateY(0); }
+      72%, 76% { opacity: 0; transform: translateY(-22px); }
+      84%, 100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeNum {
+      0%, 66% { opacity: 1; }
+      72%, 78% { opacity: 0; }
+      86%, 100% { opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="309" rx="12" fill="#09060E" stroke="#2B1B45" stroke-width="1"/>
+  
+    <text x="32" y="38" font-size="14" font-weight="700" fill="#9B89B8">GITHUB STATS</text>
+    <g transform="translate(502, 20)">
+    <rect x="0" y="0" width="96" height="22" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+    <text x="48" y="15" text-anchor="middle" font-size="11" fill="#9B89B8">Sample data</text>
+  </g>
+    
+      <rect class="stat-blk" x="68" y="232" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.000s"/><rect class="stat-blk" x="68" y="214" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.045s"/><rect class="stat-blk" x="68" y="196" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.090s"/><rect class="stat-blk" x="68" y="178" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.135s"/><rect class="stat-blk" x="68" y="160" width="44" height="15" rx="3" fill="#9333EA" style="animation-delay:0.180s"/><rect class="stat-blk" x="68" y="142" width="44" height="15" rx="3" fill="#9333EA" style="animation-delay:0.225s"/><rect class="stat-blk" x="68" y="124" width="44" height="15" rx="3" fill="#C084FC" style="animation-delay:0.270s"/><rect class="stat-blk" x="68" y="106" width="44" height="15" rx="3" fill="#C084FC" style="animation-delay:0.315s"/><rect class="stat-blk" x="68" y="88" width="44" height="15" rx="3" fill="#C084FC" style="animation-delay:0.360s"/>
+      <text class="stat-num" x="90" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#F5F0FF" style="animation-delay:0.405s">386</text>
+      <text x="90" y="276" text-anchor="middle" font-size="13" fill="#9B89B8">Commits</text>
+    
+      <rect class="stat-blk" x="178" y="232" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.100s"/><rect class="stat-blk" x="178" y="214" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.145s"/><rect class="stat-blk" x="178" y="196" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.190s"/><rect class="stat-blk" x="178" y="178" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.235s"/>
+      <text class="stat-num" x="200" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#F5F0FF" style="animation-delay:0.280s">14</text>
+      <text x="200" y="276" text-anchor="middle" font-size="13" fill="#9B89B8">PRs</text>
+    
+      <rect class="stat-blk" x="288" y="232" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.200s"/><rect class="stat-blk" x="288" y="214" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.245s"/><rect class="stat-blk" x="288" y="196" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.290s"/>
+      <text class="stat-num" x="310" y="186" text-anchor="middle" font-size="15" font-weight="700" fill="#F5F0FF" style="animation-delay:0.335s">9</text>
+      <text x="310" y="276" text-anchor="middle" font-size="13" fill="#9B89B8">Issues</text>
+    
+      <rect class="stat-blk" x="398" y="232" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.300s"/><rect class="stat-blk" x="398" y="214" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.345s"/><rect class="stat-blk" x="398" y="196" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.390s"/><rect class="stat-blk" x="398" y="178" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.435s"/>
+      <text class="stat-num" x="420" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#F5F0FF" style="animation-delay:0.480s">17</text>
+      <text x="420" y="276" text-anchor="middle" font-size="13" fill="#9B89B8">Stars</text>
+    
+      <rect class="stat-blk" x="508" y="232" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.400s"/><rect class="stat-blk" x="508" y="214" width="44" height="15" rx="3" fill="#3A1C6E" style="animation-delay:0.445s"/><rect class="stat-blk" x="508" y="196" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.490s"/><rect class="stat-blk" x="508" y="178" width="44" height="15" rx="3" fill="#6D28D9" style="animation-delay:0.535s"/>
+      <text class="stat-num" x="530" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#F5F0FF" style="animation-delay:0.580s">13</text>
+      <text x="530" y="276" text-anchor="middle" font-size="13" fill="#9B89B8">Repos</text>
+    
+  
+</svg>

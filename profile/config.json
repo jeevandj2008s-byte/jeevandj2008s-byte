@@ -1,0 +1,112 @@
+{
+  "username": "jeevandj2008s-byte",
+  "headerName": "JEEVAN",
+  "role": "AI & Machine Learning Engineer & Enthusiast",
+  "location": "Bangalore, India",
+  "about": [
+    {
+      "message": "feat: building ML & hackathon projects",
+      "date": "Today"
+    },
+    {
+      "message": "chore: exploring AI agents, LLMs & computer vision",
+      "date": "This week"
+    },
+    {
+      "message": "ship: built AI Voice Detector for scam prevention",
+      "date": "Last month"
+    },
+    {
+      "message": "init: started engineering & AI journey",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "JavaScript",
+    "C++",
+    "React",
+    "Node.js",
+    "FastAPI",
+    "Express",
+    "Three.js",
+    "OpenCV",
+    "TensorFlow",
+    "NumPy",
+    "Pandas",
+    "SQLite",
+    "Vite",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "ai-voice-detector-",
+      "url": "https://github.com/jeevandj2008s-byte/ai-voice-detector-",
+      "description": "Detects cloned and synthetic voices in 3s of audio to stop impersonation scams.",
+      "language": "TypeScript",
+      "tags": ["AI", "Voice", "Security"]
+    },
+    {
+      "name": "mars_x_mission",
+      "url": "https://github.com/jeevandj2008s-byte/mars_x_mission",
+      "description": "AI-powered Mars mission planner with a Three.js 3D globe and traverse telemetry.",
+      "language": "TypeScript",
+      "tags": ["Three.js", "Gemini", "3D"]
+    },
+    {
+      "name": "Bolo_Bill",
+      "url": "https://github.com/jeevandj2008s-byte/Bolo_Bill",
+      "description": "Voice-first udhaar ledger for small retailers with code-mixed speech recognition.",
+      "language": "TypeScript",
+      "tags": ["FastAPI", "Whisper", "React"]
+    },
+    {
+      "name": "reviewpilot-ai",
+      "url": "https://github.com/jeevandj2008s-byte/reviewpilot-ai",
+      "description": "AI review agent that notifies owners before losing a customer.",
+      "language": "JavaScript",
+      "tags": ["AI Agent", "Automation", "JS"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/wzz.jeevxn_?lqvp=MWRhampxYzRoemw2ZA=="
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/jeevandj2008s-byte"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/jeevan-dj-351548436"
+    },
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:jeevandj2008s@gmail.com"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F7F4FC",
+      "border": "#DFD3F2",
+      "text": "#120921",
+      "secondaryText": "#645280",
+      "squares": ["#ECE4F7", "#CEB5F5", "#A26DF0", "#7C3AED", "#4C1D95"],
+      "avatarShades": ["#ECE4F7", "#D9C6F7", "#BE98F4", "#9E66EE", "#7C3AED", "#5320A8", "#1A0B33"]
+    },
+    "dark": {
+      "card": "#09060E",
+      "border": "#2B1B45",
+      "text": "#F5F0FF",
+      "secondaryText": "#9B89B8",
+      "squares": ["#150F22", "#3A1C6E", "#6D28D9", "#9333EA", "#C084FC"],
+      "avatarShades": ["#150F22", "#28144A", "#441E82", "#6D28D9", "#9333EA", "#B975F5", "#EAD6FF"]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="190" viewBox="0 0 630 190" role="img">
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAvEABAAAAAAF8AAAAtoAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkAbHhyJTAZgP1NUQVReAHgRCAqYSJMUC2AAATYCJAOBPAQgBYQ+ByAMBxuWE1GUkNY+kf08sI2hj6XGsCqiIUOG7Rbjdsa1hTHb4W/xeWHLIHKz2Ts0cEeTkGZQsWFtqATvQHjFlJOI4KlgSUxIqcWUqqmlfLN86RWNnPMz5PO5ugEqcp1C0FmZif/+Putz38+yi4UgFcDwrsENPGChkIQyQEM65ZP+B4At/Nfcp90XuNkccQFAVWeqKn9ljT2V3Z+bZP8eEhTQEQhVIQMFBEUgWVdWuQrher/ffHeUi2TaGGMnRrH43DcEApADAIAiRQQhupEiGAxCTo5QUiFCaBBavRB99EEQAENHh6zt5zcqJAB0dQGAABhGY+Qsl+bO9aGNlt7IxnmiGJJQhgvEnTrVmyEG57GCiRZC3PNUAWjdMOSUQmj11FtfESJFixXfgf5rn7VJdFNI1IUTaR2tpH6pz+ppXaeaqVlGrp0yopWOUpLf8kU2kiVQQnoSKWjqlvGDj9x30XarTSJ7IgDih9hgFCBGtVP9Qi3YMGlQ2sXEz1a8tYGy+VMyWC1fV8d47gWTQ7WmGznJG1VRJ7ZxKPeGTEGtQa2PEJC7UBCvs7UYajQ0ogJNE0VpseFo7C+UDGWAsNFn1Gf1maxJ0LmVJIBGKvsBaCTfAaKI2gojz8obyGAJixU9pWvCTV0GCAWl5iQed0rsY8/ZCkoTpfee3IyjjtuZ4AFcuUEZsnUviqcDlVqqlJRSySZ1jwg9lHUUPUbNyCf5JEGtHQDd0eg8l5WIf9xVmjneIxfCiRPsTHyu8wF1n77mtQS5vLXK9YDt2BXh1AVZrVJsYZJ2bIzEGKRJxe7LMbeDmCjWFysggCUHSBZk6b66aSD3BOn+hK4X9o0c/8fC2mZp0yYEY1sz3NYEhKBYSywJclySYJsJEKljuiXoJY7C440yMAq9ir+ZR4k15gjgEChME8TIyS0xlcT13kjUj5is1jrFOpSkPGQtgoB6pBUAyuTZyRarcAAFMtdNifM6VgBu05va/vtvg+N7TbIe5PVhJ0AtqXcAekEIQooCaNGAGNR9mBoSAP4LM4kKhEFPXxZTUY8C9O9RkZC1APUGQJmYbCvJBxoS6Z45iSMkhrxYNZqEXire0YtA40q+gF4K3sELIzH5aF/QddsVZ+y37xa3vRGABlrrhCIImS9QTLs9L8AE9BOQ/AAcgHQoB4UwoJKICvga1WigQUA0hQwq8VgYRJK+CkhHck1SGNtLGR7KaCOUvRhVfE+NsreyZ0p3jSJC3kMpufaUSiUqWbBKJc9aBCtlEp1EvUi9nPWxtUwlU1Fdr9zb0XNjm54lbBBDFGA6FvWPDsLOa2dXdBK6miuZ1yYzOzhRMr8jt9KIJfM7O3PaXYwoYZrbUF+T42pvBymv7dPcXMuyZP4bQbqOeaUFqDFhelmcKld0EsI0v4Z5vwO4JTBgeiwqJvHzCYmw6v0RQcdMJsOIezmmkBLNwihLeTvwN+SNyqsRSdXt2ylYmiHsZEzInpcBFgzlIqcWtwhxM3E8nWluT0euNbCElVS2FYdvYoNYYHIFFEPXMopG/TKDYqGI91HZDZYFtYztPf9NzjJd/N5EJ7c+nhDK6C7FN0Yvh/piLJHsctAtnPHggS64CQIrV3CmSe93uTfC2S0vWPPVauLNDwhsTSSz9Soj0HX5isIovNvG2e3KmMd+EwU0SymaXKSN9bJVO8702XYuopqtKeAte/C+vgZY1DDi1r09N+7u7XEsuUnm3wo63MC8627yFaUyDNO/mYJiVDzVBJyoY6qJAjpRHcMMYDeo68ZSKigppLQNbnAfO9ar9WhiJesql1TMqBaTBSFQV8htqjwNYjVbsXGjttLY0tLDNSOImYkZf8fhw9qWIwmuBqKCgnTHNJGw8MzFS6lTQO6a+bTczRBWB7AVAWAw42bVtb4xL9Z2h6ZKnvTxVFU2P71586pvM8B81vInN25c+f1OqYL8eNvIbbHIvPH29OtvV6fdef9uwSsu533UFeLS6UT/ADRnS26Lc4myhkLmnzq5SbTaSzgO/l/Wi6ecMmnTtMlIk5U0peVVKcQ8R5G1yN4vLzmVv94Q7ugpjCwtzK70pfN1E0fAI+ZypsICLi8zJY1/0RhR0nPQaIcpr2pIBv6VuRs9/Qc0ul1H87IeGjP4eIsotU8c7PaNrq+Y4fGrfjDV2HLtXHlR5sDDKRlJqZ+hTFZcXlKk1fjFd8TdZJZWa3aWWgc3jvbt8Yr1xg3I561cK7d8fh5nM7earZEmszRk5Hj5VktObXI/Ft/EoZRbjOGMxkKbxbzJbLMWGrn8aJFy11ojScbXZWV7i1q57Frw8YWaWq6+Mif4pIv7Zf82RJQWTxLiLLE8ZzP34218WBDe27HbudvHlztK9jj3RMjDfB87P96B3eecpxKHxttJo0ZpGmSzuurHeCd560e7rINsJmWIv6rAIbrKY2KMRTaz3/xY3phvtnJ+7rmj5h3xvL97DD/AbhtcP9QzQRxeaOZyjZyN88LlvLfgqFPSdsWJqemvxMbZ0r7Pnnv3oqhK/SknLIZBFk1nalBiaobVfCAxLjU2Mds4gNs7eF/UA13fz6L2l+yL/kynOy9PhhqD2D37gYPVMqmbxZeR7eXXW7Jr0WcpLFfLb+Czvc78oEKe59ZzPF9YYAHt8VJQfe4d0a/RFjlLigc3jPLtKUquFjKM1sGlZq2WzNo97c987kMAJ/CIv9WxBo+/h46r6i/2dzeNqo0U+/Dm4oL8td1faDejM0pVJtbwyYk5BTHRX3WUsoJiYIndUSt4+Wv3le4UqwIJhqzPDVFzD5ayHoVQVtK/rrIBw18ZWGazbnNu2yZue8/5nrXI1OpEosw3fly9V/Sai4rzjFyxObue+onj8OOl2Jrp43fr0jnd2injq3fnx0x3rJC7OLZBrV4Qa1pcaQJhwWs3Lu5fHdtYMLNwU0TE1LJ+M5EkMzyLjXthMLyIi32GN56fz+Qc9sJCh52f7Zptb8o2+iz5aWJFzgS/6fXQkNB7TnjYR5GFJhQrIgVOQDLP3SVslilQpnU3BB+AFxMuC/BUWMVZ+4R9U3ECah4KD6dK5QNa8WvUjR8M26zFN0uufDPiUeCB8OBxACt19Dex38SZob8Iv/CWoO0Xhi8NiI2KTD+9Z/Sw6JnCjKwZ2bvjkPdRdIONV48ybx2Kt1c2BtfWtTKMyM5aXXo+b0CIFNYKtwRxXJm2edqIaY99U99dhtHiPp4G/MLwJ4Gs211CltBEomIeufj66EcN/JjUtO/47nDMckm6dHd0XIjyqPbtLp6uvqRbC//Cr2O/jkPjuwmzmgtH9Y0Yqje5TMkGzhadmriyOWlUqN4dHqQRXtfbYpC0LLI8LNwZGekMDysHZYACQDBSVLwd4hD6/z8qIPR0wb8X0SAdEbYX9A0oAZ26GgNyGwBcAJVEy2KbwJtdfyQN2/9bE6O+SqDlUVOpd0AAULmS9f99382nMv0upemvAODdNw5ujd3eee2Xv/O7kigP/Un/mAJCBvAPm0J5LDgQgUFGX1lalYkaMsEPKVACPNTILjBt5QEDIDzZ0qTHMBZEdR5Ew9uwFK3EgWzlX6730JvKf2tQiwKwQybsZ3IbOpf6/6+ItmX8bdU0Xy4QAvj8jwEggDTrSJ0XvK7bpFEAVjMa6WQArvsLLCF03ltCUXq5hGayfolEsqYlQUL1XxwsUdQaBJDruZWkj1SiapKZr1kNBuDksDC2gxBj0gh+JBqFKnQkCfF8jMYWuHDYHFNOEkXExPi+JL6AZqulMqVqliHHcU+mamPUcEhVqI4Wbzf6aGPiI7K9bnJl/DV658rTMVevogLSJOacK/Bjptu54JrLi5CpVe6TeHyfuSHXyN1Ku+UPo1nbR/5mGv2+o/kIOztfb/kQ7Rq3rqFWAKLt5XTtklUA') format('woff2');
+}
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    .tag-pill {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popTag 12s ease-in-out infinite;
+    }
+    @keyframes popTag {
+      0%, 66% { opacity: 1; transform: scale(1); }
+      72%, 76% { opacity: 0; transform: scale(0.7); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="189" rx="12" fill="#09060E" stroke="#2B1B45" stroke-width="1"/>
+  
+    <rect x="32" y="30" width="14" height="14" rx="3" fill="#9333EA"/>
+    <text x="56" y="42" font-size="17" font-weight="700" fill="#F5F0FF">reviewpilot-ai</text>
+    <text x="32" y="84" font-size="14" fill="#9B89B8">AI review agent that notifies owners before losing a</text><text x="32" y="106" font-size="14" fill="#9B89B8">customer.</text>
+    <circle cx="38" cy="150" r="5" fill="#C084FC"/>
+    <text x="52" y="154" font-size="13" font-weight="600" fill="#F5F0FF">JavaScript</text>
+    <g class="tag-pill" style="animation-delay:0.30s">
+      <rect x="180" y="138" width="90" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="225" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">AI Agent</text>
+    </g><g class="tag-pill" style="animation-delay:0.38s">
+      <rect x="280" y="138" width="107" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="333.5" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">Automation</text>
+    </g><g class="tag-pill" style="animation-delay:0.46s">
+      <rect x="397" y="138" width="39" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="416.5" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">JS</text>
+    </g>
+  
+</svg>

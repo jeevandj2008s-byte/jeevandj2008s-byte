@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="190" viewBox="0 0 630 190" role="img">
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAvMABAAAAAAGAQAAAttAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjobHhyJTAZgP1NUQVReAIEgEQgKmFyTFwtkAAE2AiQDgUQEIAWEPgcgDAcbwxOjopSTJk/2Fwc8GWo8YkQIGAlrUYemo0MNx8pNd8VqPMHbfJH2C8QSKiI8VzwvYBk8bfv/ObtYtNGICypWoawFu5SIta6FawKKYtd97/9+UR3Iw/f35rn3fd8V6rYp45kAVuq6Hl1MwsEGmIyHGkhiHTz6m0VzuRv+nUCBULZK3V0eWFVIoMTmbYkVOcf5D1t4sU0kcYReIYrqVs1e/m+/fnXuWzmz3xzzr5W8h0RcIqWS5u2szc7Ois83U8STeIg04ltENIqFxiE0IqmRCaEQamaxzS7ViSNarIRQpvq+nwIEoAQAACUGEYuQkyNUVAgNLSJBIiJZGiJDBoIA5HR0yLa7rQexZAAcHACAAORY8yhLf+PSvzoPNXXAjtjKQI5S0kmB+PbUmX92FUnLheAs1AAiH6AB0GLIKanFS5IiTaZsBjnyFFSg/8tHZZUOBUTfvYjW0Wrqh/won8i78ojcNaSbYpmWjlKTn+KTOCn+A7UkhcQC0S+Jb7znIbc4yzFWhYgInIeCaBQgzvKQ/MFQtNFGI+UWEB8d8f4mzJ5PiINjDHeZ51peQB6nSmitzg0npRtdXhYR4ww1ppaAOZMtgHqyKCPasHJp0QCS9aA8wimuQI/GfmOKiZYhK07lR1zlIsGpR0erjYjiWZUEpFB8xRCl6v2w5TXxAjJVxq4KQ0313MPrARlgyn1xFUmk2+NnoDhRdue+I9ic2UGWzwDO2tQY3z8VY+lFbBuVakqtDY3mydkM1O0Uhlyvig/iA4/W6wVIRKukeKoJ8Qc9PcE6b1Hq9IQE54ineAWgdek+4lhS3ba/hnraWRRHhGMs1THpKntZpSkIlrCpQukKJ/Lu2xkaqY6vQESHlSQrUeJCPlsTMKRA7KmE3gn7Qi18Z2EvrfGSl5Ro7IyQ+zwrKFEF/uM/qa7Sy7DTCFBFWch/GEXOYZealWRUjYi6zyw8WMybzKtQWEIqlpO1qEBx5mwIZos+rWfDaOvI0keOEwXUVdIIoFXdmhyiKjiAgjir3Yk7ercA3IexVf7qXoLZB48SBuT+jwFqRL0BYEQhiFgUIAkNyEWdT06tEgD/3JtCNCBMUs5lDRXarRATUFhGjgPqKR3UVJBDgDxDjaAdcxIVyByF66/Yl1FjlKnGc2rRo49fSNiidVs9wCi16bpLBk2Ztfx0FRx85j73WDVqoYC/rvI4741FTpjeUpIgPQNdJQSQ9UH0NcjeAF5ABWCUNBBOaUGRKVA+xz4XV4HuVzFKVl4VRZZ8GGAKSqGEm0E0jZnReEKGRiVZGxmIx+KR7cGBKJ4Lh2OHjw4CJyl5SRJOe3lxyZlyNGn4nmihIUZUDeaVRs5hDi56+IvM4Edu0GO2cxIBwxWOSO6A/AX9GZHhHxH+XWMUkJz/JWppFy+Aqmfs6F/ECn463KOJyguO3/FiDXVdtG4DOP+NQlNCexZKYRnNwPSYWYoPrb7b8JF+da/ckP5FALFQofKb0QyG4QjLJtWb4+YsG34h7Gp6z3oHWwyIYAtjZ1yk5AwKp1pwQcBavlceG1eeYNkeWSBVr9ZMOtnRyYqtV4zlf8EWFOMflfvnsYqZ26fuN98eniyDI/Bpgs3ikmOvyOuiKUUoMCgudTa3hb70uHmi6c356UoBWufldpVLtBuWComKA6oA4wyEMvVCN7ANS9LYDdcRPzRJXTZLjUI3RvKVlcn3DoIDR3dqqnAackQ9vNPEVnsi+Vn1O5Dt/Yyggh6yKiqdpBqJhKJdXuOIPKGNYBsUO435sBJSWyhO6HXTzyz1Mi0y0MVadVirxpv69akwQaXcrdagzrWkSdeFnqwPR/lHdPh7vMVJF0mh7nJCKh6k/SqDfPtCMe0RKfVRY0MqDC8ZKpnkWFJWq3Rb2nzLtkQkDCjjcb6BviOeuOeeO051GHKZax+/++7bg6vfS4gGyvylmdOiUXX361t3vT5Yfv/bCw1edZvlvYN4rdPJO0Uw9MbdzaEa1u/IcbCBOEFzoDNo97bYc/jpxCDC4sm1J4v/kf9CKI/zhMotAyrJ4rU5bO4mS0kZf1dA700RZloazH2jFfzYyjR8Ui3X2FDPWapKy/mng9melM45b6NlYLwSB5cX8Qvxsf/jm+314Z1vH4z31dZqfQ9ufzt41+v4My4N+trag/29V1iqH2Er+QK7FOte6e4fnfP3bPvCmm8ah1y1bq7LVtVxWWllcdlHKI+zByprRvhT7DXDgUr76MoE1S/lcizb4LJbT7W6HA0sV5cjUf0rE1Ao4vjcyPmjwbluZ1eLNSmJ7J4nvSGFE5JsXZ68dtbmsp5ihcJsHe/gTuFGoziOH6s2j9hyfvNw7OahdZjz99WM/k85m8w/jUuxzlUh357Hcy5rE+/is6LwlnGeeN4o3+X1nC+en63MGn1ffP9sDL0h3RROzOXb3a5u/4RvWZpqsHK1LOfiRtArPviPK0TZS7eL2Khozst3lX99u5hoM/Yx14qwmzrtCa+WRRWVVTqsFxfll+UVmdl27oLuC40P6zI/Ml7kuTDnI53uJuNFGDJJ/bNvBDg0i2Pso5XmEf4Eu3k4dttzhYb5E3nzyCi+s4HnuRM4v7yh3s4IVGLwxtPxUNHj7A7Mjp5vKxkUKllH98mq3/y1jjs1hJfXWXhG4LmxYPKFk3XcQJvU1h+aHTZI6bzVWV93bG+WEcOKRk2rNMSXFNXU5+Z89kqLQlB1eNzeYWFEfPPRlnOkgUihqfpjk/HQJS0Kn0po9bSN9QUw1dzR6nKcKZ55pnTmW+JbDlvjKSKK4kaXFv0j0ojV5rSwnNOaPol/ZRHfTnlDW0vn6So43XHrS4PjHw/X3yi8/CQ9fqh77B6b7R5ho9uvfh1MnD1grhm2SU1OZ5PV0Vxvtjoc1lbppmsLxH9KD9ylGF9bGjPbaoeDZhTHmZ7My3/aZHo6P+9JvPC4qYrzuhsavG5+r3fPHTKzo/a6cqmnZjnc+HxGfMYmrs96L9RIyMCRBoETUCLkucJpyg910n63MAqwewm3CfD1OKTdC4ULN3A1tD4iPLIRq97SgR+Nd39jOtPhvMdz+xfTj0YeFh5+LIIqbc4XeV/kmxk/CD/wk0f9PzF9akKeMXSF8aNzJnN2hO3qbfP4Eljey6lJMMKgdWQMzrP6atOGx/qYps3Vx7Qs7hgRDMJxwr2CtNiadMTm9KZ/Ytmbh+Hs8AZPRMLC1OOR6vsOhGohRIy5j/by/pxHA/x84nKP2XnBAsXaitjzcqIqdBm7D7il9Y5nAsun5P6En+d9no/gV+HuEQ2zmdkTTGNvY4mJc+WUFR1VbM5mMP36qAThecaVi+KL+a4svWgwiPqsLlAjqAHRygdiAPLp2j90su6xsr5Fjf5y5aYyq1MDenhoFCwC0AvUnI5DlCDy0f/C5TirOTZCmabu5Pcto95AANSmrPb778iopvHnWJr+DIA33y+5jZ7/87kffq/rN9NHfwCIRgEAAr+7cVAHFtxlY5C5K1ZZZpIHVTAEYfAICwC/fy9A48GGAPQ+e50tggWQjBY7Bze8Dv9FR+GIOfDnW4BeNP11LDrZBLBLTbiIKW3oxsDfPzJ0Zuh3h0ezQpF4wMe/DAABVDperJtEH5+kUSAVjlBTSRUH4C6/wTZC561tFLVnttEanbBNpkRoW5QMbVujFTGWIYBSyn4yFwGiqTPI/6a0kANEC+b4zWuxym9WWFC/CWGTpqzymrDKbplf2LwV7RbMW1BKNGHSmll+y/pMWLYibME8RpUyVSpV0n2M3gUzm8Aa9IWya9j6XGPxW2QOTy7aqrcfI91XXsElo6cEE0vYZylYjti0nQepkrfG2FSZL6N4gUu5atGQ9crXFZPC1oFrAsoEz/uhyrdwuOXH21CIttq3gwlVAKL/bXHQztEAAAA=') format('woff2');
+}
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    .tag-pill {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popTag 12s ease-in-out infinite;
+    }
+    @keyframes popTag {
+      0%, 66% { opacity: 1; transform: scale(1); }
+      72%, 76% { opacity: 0; transform: scale(0.7); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="189" rx="12" fill="#09060E" stroke="#2B1B45" stroke-width="1"/>
+  
+    <rect x="32" y="30" width="14" height="14" rx="3" fill="#9333EA"/>
+    <text x="56" y="42" font-size="17" font-weight="700" fill="#F5F0FF">ai-voice-detector-</text>
+    <text x="32" y="84" font-size="14" fill="#9B89B8">Detects cloned and synthetic voices in 3s of audio to</text><text x="32" y="106" font-size="14" fill="#9B89B8">stop impersonation scams.</text>
+    <circle cx="38" cy="150" r="5" fill="#C084FC"/>
+    <text x="52" y="154" font-size="13" font-weight="600" fill="#F5F0FF">TypeScript</text>
+    <g class="tag-pill" style="animation-delay:0.00s">
+      <rect x="180" y="138" width="39" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="199.5" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">AI</text>
+    </g><g class="tag-pill" style="animation-delay:0.08s">
+      <rect x="229" y="138" width="64.5" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="261.25" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">Voice</text>
+    </g><g class="tag-pill" style="animation-delay:0.16s">
+      <rect x="303.5" y="138" width="90" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="348.5" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">Security</text>
+    </g>
+  
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="190" viewBox="0 0 630 190" role="img">
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url('data:font/woff2;base64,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') format('woff2');
+}
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    .tag-pill {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popTag 12s ease-in-out infinite;
+    }
+    @keyframes popTag {
+      0%, 66% { opacity: 1; transform: scale(1); }
+      72%, 76% { opacity: 0; transform: scale(0.7); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="189" rx="12" fill="#09060E" stroke="#2B1B45" stroke-width="1"/>
+  
+    <rect x="32" y="30" width="14" height="14" rx="3" fill="#9333EA"/>
+    <text x="56" y="42" font-size="17" font-weight="700" fill="#F5F0FF">mars_x_mission</text>
+    <text x="32" y="84" font-size="14" fill="#9B89B8">AI-powered Mars mission planner with a Three.js 3D globe</text><text x="32" y="106" font-size="14" fill="#9B89B8">and traverse telemetry.</text>
+    <circle cx="38" cy="150" r="5" fill="#C084FC"/>
+    <text x="52" y="154" font-size="13" font-weight="600" fill="#F5F0FF">TypeScript</text>
+    <g class="tag-pill" style="animation-delay:0.10s">
+      <rect x="180" y="138" width="90" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="225" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">Three.js</text>
+    </g><g class="tag-pill" style="animation-delay:0.18s">
+      <rect x="280" y="138" width="73" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="316.5" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">Gemini</text>
+    </g><g class="tag-pill" style="animation-delay:0.26s">
+      <rect x="363" y="138" width="39" height="24" rx="4" fill="#3A1C6E" stroke="#2B1B45" stroke-width="1"/>
+      <text x="382.5" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#F5F0FF">3D</text>
+    </g>
+  
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84" role="img">
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAPIABAAAAAAB6AAAANvAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVF4ATBEICoNMgwALFAABNgIkAyQEIAWEPgcgDAcbKAbILgrshmOHWwmjTFgJL2KFZtgL3ho8Tzr1/TvZtaUgOA0QFInWuKNT4BVoYgb931r7e2nTWVcxTGbN5sRbJPEoldQoFQLb/W448XHAASYcJtAFKvV/mX/hltIMVfX/3099175YX/zg/3ya4c4oU8tG0bTR2gY0g2iaVfKoBKNsZPU2rSSkLqOjQGSHNBEZXTsRBPADABQKQSM4cCIIYOLhIU2bj9dAYgDYABDApERjOuXx9o0OGugB6dp5ZMcEGwKGdjJ2Aq0ACUgBAwDXMk4UgqAxVE+ZhwOUT/UEaLN6S3+S0RBQ4IYUhQ/UegJwkGbU/Pv/KvRfyUlAlj64ASpN3QYSOBAEFwoIo4EUasYI4UAAow5SiECENBGcaAQlQQAIoAElhswDtRdQcqD0B+QwAArQzjaB0Q0qgIkLhaIZRKR+wERJsPfa2Q4aASI7sBEIgBuAEFAL8AJLgCgQBgAEZUOQQpr7xVlmYIaf5fDHj0RUWrd3Xbw3LKsmXjZ9Vz3mDZi65hrKFDOy+mr3mhsipu8i1ZcssbQp/srC/1hdtSXDqN5nWViO6Y3yXnnjL6qMrVSZ2rve9K3d9zG+/eI9YNXso3rv0NuraPOX0cmv23SGf3ePIY/jCf1w91NefLyisJG/8TPZfMrq4UNF69ujaHhft28n27y+qBW1/84tzM57Srf1O/POxtVdcB4tPOnNYu9w66ENkrrbN3Sm2R2a5ht5jqy8wibV1VnpealZJRXt6l9dViYd88Q+TVrVcmXyU49na34j2Texk6V2Z0diZ2tcJ9ClYQBOXIGtbxigG1DZ2t0XEUCVGStX1pwZEFj3G6n1S4A7l9eYhr998fOvStmqp34MOFEACPxBt+qpULdVgYCCbtWT5wYMNKR3YH2lJuAZAriZj4utOO2jaRRg4UMjhhvYy09GweMuKgI4j5q6FqBBjuHoIEZbwUmWJJGAHxEuw0PNGIgf5j8VhAl0hqkQzcABohDRHrBEPMHBEOugaQcRafYmMA0W0RmLd6RAdu6xdvZEmMauSJ4ihQrBZUc5u8lQU+porakUni9KD8xuwTaudjeG7YoUTE+Crg9gy/hyu452MAmLtrZr5OhAgO2ObBmenoONaFKUL98IIvVMjihRQ2CqWEClsXsDARpSzU4SCKk7xd5GYzY=') format('woff2');
+}
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    .lnk-sq {
+      animation: lnkPulse 12s ease-in-out infinite;
+    }
+    @keyframes lnkPulse {
+      0%, 66% { opacity: 1; }
+      72%, 76% { opacity: 0.2; }
+      84%, 100% { opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="299" height="83" rx="12" fill="#09060E" stroke="#2B1B45" stroke-width="1"/>
+  
+    <g transform="translate(26, 26) scale(1.3333)"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" fill="none" stroke="#C084FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 6l-10 7L2 6" fill="none" stroke="#C084FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="74" y="47" font-size="17" font-weight="700" fill="#F5F0FF">Email</text>
+    <rect class="lnk-sq" x="258" y="35" width="14" height="14" rx="3" fill="#9333EA" style="animation-delay:0.30s"/>
+  
+</svg>
