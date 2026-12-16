@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img alt="JEEVAN — AI & Machine Learning Enthusiast in Bangalore, India" src="profile/cards/header-light.svg" width="100%" />
+  <img alt="JEEVAN — AI & Machine Learning Engineer & Enthusiast in Bangalore, India" src="profile/cards/header-light.svg" width="100%" />
 </picture>
 
 <picture>
@@ -99,4 +99,3 @@
 </picture>
 
 </div>
-<!-- profile-readme -->
